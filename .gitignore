@@ -1,0 +1,7 @@
+.env
+accounts.json
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+get_chat_id.py
